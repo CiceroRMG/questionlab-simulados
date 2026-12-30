@@ -3,26 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Questões e simulados gratuitos para estudantes da rede pública, com explicação em cada resposta.">
+  <meta name="description" content="Lições curtas e simulados gratuitos de Administração, Economia, Administração Pública e Métodos Quantitativos para a graduação.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:">
-  <title>QuestionLab Simulados</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦉</text></svg>">
+  <title>QuestionLab: estude para as provas da graduação</title>
+  <meta name="theme-color" content="#0b57c9">
+  <link rel="preload" href="fontes/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦀</text></svg>">
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+  <svg hidden xmlns="http://www.w3.org/2000/svg">
+    <symbol id="siri" viewBox="0 0 200 160">
+      <g fill="none" stroke="#c93c12" stroke-width="9" stroke-linecap="round">
+        <path d="M54 106q-24 2-34 22M62 122q-18 6-22 26M146 106q24 2 34 22M138 122q18 6 22 26"/>
+        <path d="M56 88C32 86 26 70 30 52M144 88c24-2 30-18 26-36M84 68l-4-22M116 68l4-22"/>
+      </g>
+      <path fill="#ff5a24" d="M31 58C9 57 3 30 19 14c2 12 8 17 13 19 2-8 9-15 18-17 7 19 2 42-19 42z"/>
+      <path fill="#ff5a24" d="M169 58c22-1 28-28 12-44-2 12-8 17-13 19-2-8-9-15-18-17-7 19-2 42 19 42z"/>
+      <ellipse cx="100" cy="100" rx="58" ry="41" fill="#ff7a45"/>
+      <path d="M58 86c14-22 70-22 84 0" fill="none" stroke="#ffb08c" stroke-width="7" stroke-linecap="round"/>
+      <g fill="#fff" stroke="#c93c12" stroke-width="4"><circle cx="79" cy="42" r="15"/><circle cx="121" cy="42" r="15"/></g>
+      <circle cx="82" cy="43" r="7" fill="#1b2440"/><circle cx="118" cy="43" r="7" fill="#1b2440"/>
+      <path class="boca-ok" d="M82 104c4 20 32 20 36 0z" fill="#7a1f05"/>
+      <path class="boca-nao" d="M84 118c8-12 24-12 32 0" fill="none" stroke="#7a1f05" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="66" cy="106" r="7" fill="#ff5a24"/><circle cx="134" cy="106" r="7" fill="#ff5a24"/>
+    </symbol>
+    <symbol id="i-livro" viewBox="0 0 24 24"><path d="M12 6.5C9.5 4.7 6 4.3 3 5v13c3-.7 6.5-.3 9 1.5 2.5-1.8 6-2.2 9-1.5V5c-3-.7-6.5-.3-9 1.5z" fill="currentColor"/><path d="M12 7v12" stroke="var(--cor)" stroke-width="1.6"/></symbol>
+    <symbol id="i-ideia" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2zM8.5 18.5h7V20a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2z" fill="currentColor"/></symbol>
+    <symbol id="i-trofeu" viewBox="0 0 24 24"><path d="M6 3h12v2h4v3a5 5 0 0 1-5 5 6 6 0 0 1-4 3v2h4v3H7v-3h4v-2a6 6 0 0 1-4-3 5 5 0 0 1-5-5V5h4zm0 4H4v1a3 3 0 0 0 2 2.8zm12 0v3.8A3 3 0 0 0 20 8V7z" fill="currentColor"/></symbol>
+    <symbol id="i-estrela" viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.8 1.5 7.1L12 17.7l-6.3 3.6 1.5-7.1L1.8 9.4 9 8.6z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></symbol>
+    <symbol id="i-fogo" viewBox="0 0 24 24"><path d="M13 1c1 5 7 7 7 13.5A8 8 0 0 1 4 14.5C4 11 6 9 7 6.5c1 1 1.7 2 2 3.5C11.5 8 13 5 13 1z" fill="#ff7a1a"/><path d="M12.5 11c.5 2.5 3 3.5 3 6a3.5 3.5 0 0 1-7 0c0-2.5 3-3.5 4-6z" fill="#ffd24a"/></symbol>
+    <symbol id="i-simulado" viewBox="0 0 24 24"><path d="M5 2h14v20H5zm3 5v2h8V7zm0 4v2h8v-2zm0 4v2h5v-2z" fill="currentColor" fill-rule="evenodd"/></symbol>
+    <symbol id="i-docente" viewBox="0 0 24 24"><path d="M2 4h20v12h-8l3 5h-3l-2-3.5L10 21H7l3-5H2zm4 4v2h12V8zm0 3.5v2h7v-2z" fill="currentColor" fill-rule="evenodd"/></symbol>
+  </svg>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
   <header>
-    <p class="marca"><span aria-hidden="true">🦉</span> QuestionLab <span>Simulados</span></p>
-    <nav aria-label="Principal">
-      <button type="button" data-tela="inicio" aria-current="page">Estudar</button>
-      <button type="button" data-tela="professor">Professores</button>
-    </nav>
+    <div class="faixa">
+      <p class="marca"><svg class="siri" aria-hidden="true"><use href="#siri"/></svg>QuestionLab</p>
+      <nav aria-label="Principal">
+        <button type="button" data-tela="inicio" aria-current="page"><svg aria-hidden="true"><use href="#i-livro"/></svg>Trilha</button>
+        <button type="button" data-tela="simulado"><svg aria-hidden="true"><use href="#i-simulado"/></svg>Simulado</button>
+        <button type="button" data-tela="professor"><svg aria-hidden="true"><use href="#i-docente"/></svg>Docentes</button>
+      </nav>
+      <p class="placar">
+        <span><svg aria-hidden="true"><use href="#i-fogo"/></svg><b id="sequencia">0</b><span class="so-leitor"> dias seguidos de estudo</span></span>
+        <span class="pontos"><svg aria-hidden="true"><use href="#i-estrela"/></svg><b id="pontos">0</b><span class="so-leitor"> pontos</span></span>
+      </p>
+    </div>
   </header>
 
   <main id="conteudo" tabindex="-1">
     <section id="inicio">
-      <h1>Treine com simulados gratuitos</h1>
-      <p class="apoio">Sem cadastro e sem anúncios. Responda, veja a explicação na hora e descubra em qual disciplina vale a pena estudar mais.</p>
+      <div class="capa">
+        <div>
+          <h1>Estude para as provas da graduação, uma lição por vez</h1>
+          <p>Lições de 4 questões, com a explicação logo depois da resposta. É gratuito e não precisa de cadastro.</p>
+          <button type="button" class="principal" id="continuar"></button>
+        </div>
+        <svg class="siri" aria-hidden="true"><use href="#siri"/></svg>
+      </div>
+      <div class="colunas">
+        <div id="trilha"></div>
+        <aside>
+          <div class="cartao">
+            <h2>Seu progresso</h2>
+            <p id="licoes-feitas"></p>
+            <ul id="barras" class="barras"></ul>
+          </div>
+          <div class="cartao">
+            <h2>Prova chegando?</h2>
+            <p>Misture as disciplinas e responda 5 ou 10 questões de uma vez.</p>
+            <button type="button" class="secundario" data-tela="simulado">Montar simulado</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="simulado" class="estreita" hidden>
+      <h1>Monte seu simulado</h1>
+      <p class="apoio">Escolha a disciplina e a quantidade. Parte das questões de Métodos Quantitativos muda de números a cada vez.</p>
       <form id="form-simulado" class="cartao">
         <fieldset>
           <legend>Disciplina</legend>
@@ -35,37 +94,50 @@
             <label><input type="radio" name="quantidade" value="10"> 10 questões</label>
           </div>
         </fieldset>
-        <button class="principal">Gerar simulado</button>
+        <button class="principal">Começar simulado</button>
       </form>
-      <div id="historico" hidden>
-        <h2>Seus últimos simulados</h2>
+      <div id="historico" class="cartao" hidden>
+        <h2>Seus últimos resultados</h2>
         <ul></ul>
       </div>
     </section>
 
     <section id="questao" hidden>
-      <p id="progresso-texto"></p>
-      <progress id="progresso" aria-labelledby="progresso-texto"></progress>
-      <form id="form-questao" class="cartao">
-        <fieldset>
+      <form id="form-questao">
+        <div class="topo">
+          <button type="button" class="sair" data-tela="inicio" aria-label="Sair da lição">✕</button>
+          <progress id="progresso" aria-labelledby="progresso-texto"></progress>
+          <p id="progresso-texto"></p>
+        </div>
+        <fieldset class="estreita">
           <legend id="enunciado" tabindex="-1"></legend>
           <div id="alternativas" class="alternativas"></div>
         </fieldset>
-        <div id="correcao" role="status"></div>
-        <button class="principal" id="avancar">Responder</button>
+        <div id="painel">
+          <div class="estreita">
+            <svg class="siri" aria-hidden="true"><use href="#siri"/></svg>
+            <div id="correcao" role="status"></div>
+            <button class="principal" id="avancar">Responder</button>
+          </div>
+        </div>
       </form>
     </section>
 
-    <section id="resultado" hidden>
-      <h1 id="nota" tabindex="-1"></h1>
+    <section id="resultado" class="estreita" hidden>
+      <div class="festa">
+        <svg class="siri" aria-hidden="true"><use href="#siri"/></svg>
+        <p id="estrelas" class="estrelas"></p>
+        <h1 id="nota" tabindex="-1"></h1>
+        <p id="ganhos"></p>
+        <button type="button" class="principal" data-tela="inicio">Voltar para a trilha</button>
+      </div>
       <div class="cartao">
         <h2>Desempenho por disciplina</h2>
-        <ul id="por-disciplina"></ul>
-        <button type="button" class="principal" data-tela="inicio">Fazer outro simulado</button>
+        <ul id="por-disciplina" class="barras"></ul>
       </div>
       <form id="form-feedback" class="cartao">
         <h2>O que você achou?</h2>
-        <label>Você é <select name="perfil"><option>Estudante</option><option>Professor(a)</option><option>Outro</option></select></label>
+        <label>Você é <select name="perfil"><option>Estudante de graduação</option><option>Docente</option><option>Outro</option></select></label>
         <label>Foi fácil de usar? <select name="facilidade"><option>5 - Muito fácil</option><option>4</option><option>3</option><option>2</option><option>1 - Muito difícil</option></select></label>
         <label>Ajudou nos estudos? <select name="utilidade"><option>5 - Ajudou muito</option><option>4</option><option>3</option><option>2</option><option>1 - Não ajudou</option></select></label>
         <label>Comentário (opcional) <textarea name="comentario" rows="3" maxlength="500"></textarea></label>
@@ -74,7 +146,7 @@
       </form>
     </section>
 
-    <section id="professor" hidden>
+    <section id="professor" class="estreita" hidden>
       <h1>Monte sua lista de questões</h1>
       <p class="apoio">Crie questões e envie o link para a turma. A lista fica salva neste navegador e vai dentro do próprio link.</p>
       <form id="form-professor" class="cartao" novalidate>
@@ -96,7 +168,7 @@
       </div>
     </section>
   </main>
-  <footer>Projeto de extensão universitária, gratuito. Nenhum dado pessoal é coletado. <a href="https://github.com/CiceroRMG/questionlab-simulados">Código no GitHub</a>.</footer>
+  <footer>Projeto de extensão universitária, independente e gratuito, sem vínculo oficial com a UDESC. Nenhum dado pessoal é coletado. <a href="https://github.com/CiceroRMG/questionlab-simulados">Código no GitHub</a>.</footer>
   <script type="module" src="app.js"></script>
 </body>
 </html>
