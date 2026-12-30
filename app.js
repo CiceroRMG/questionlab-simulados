@@ -32,7 +32,7 @@ function mostrar(id) {
 }
 document.addEventListener('click', (e) => {
   const tela = e.target.closest('[data-tela]')?.dataset.tela;
-  if (tela) { mostrar(tela); $('#conteudo').focus(); }
+  if (tela) { mostrar(tela); $('#conteudo').focus({ preventScroll: true }); }
 });
 
 // ---- Trilha ----
@@ -152,7 +152,7 @@ function mostrarResultado() {
   salvar('historico', [{ data: new Date().toLocaleDateString('pt-BR'), acertos: r.acertos, total: r.total }, ...ler('historico')].slice(0, 5));
   $('#aviso-feedback').textContent = '';
   mostrar('resultado');
-  $('#nota').focus();
+  $('#nota').focus({ preventScroll: true });
 }
 
 async function copiar(texto, aviso, mensagem) {

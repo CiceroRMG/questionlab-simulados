@@ -68,7 +68,9 @@ header :focus-visible, .capa :focus-visible { outline-color: var(--sol); }
 .capa::after { content: ''; position: absolute; inset: auto 0 -1px; height: 44px; background: var(--fundo); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 44' preserveAspectRatio='none'%3E%3Cpath d='M0 24C40 24 40 4 80 4s40 32 80 32 40-12 80-12v20H0z'/%3E%3C/svg%3E") 0 0 / 240px 44px repeat-x; }
 .boca-ok { opacity: var(--feliz, 1); } .boca-nao { opacity: calc(1 - var(--feliz, 1)); }
 
-/* Trilha */
+/* Trilha: as alturas mínimas evitam que a página pule enquanto o app.js monta o conteúdo */
+#trilha { min-height: 2560px; }
+#barras { min-height: 211px; }
 .colunas { max-width: 66rem; margin: 0 auto; padding: 1rem 1rem 3rem; display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 3rem; align-items: start; }
 aside { position: sticky; top: 5rem; }
 .unidade { margin-bottom: 2.5rem; }
