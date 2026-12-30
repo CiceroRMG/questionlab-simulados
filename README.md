@@ -7,6 +7,8 @@ Atividade Extensionista III (UNINTER, Bacharelado em Sistemas de Informação).
 - Professor: cria questões e envia a lista para a turma por link, sem servidor nem cadastro.
 - Matemática: parte das questões é gerada na hora, com números diferentes a cada simulado.
 
+Site: https://cicerormg.github.io/questionlab-simulados/
+
 ## Rodar
 
 ```bash
