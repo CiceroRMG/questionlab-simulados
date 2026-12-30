@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Questões e simulados gratuitos para estudantes da rede pública, com explicação em cada resposta.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:">
+  <title>QuestionLab Simulados</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦉</text></svg>">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <p class="marca"><span aria-hidden="true">🦉</span> QuestionLab <span>Simulados</span></p>
+    <nav aria-label="Principal">
+      <button type="button" data-tela="inicio" aria-current="page">Estudar</button>
+      <button type="button" data-tela="professor">Professores</button>
+    </nav>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section id="inicio">
+      <h1>Treine com simulados gratuitos</h1>
+      <p class="apoio">Sem cadastro e sem anúncios. Responda, veja a explicação na hora e descubra em qual disciplina vale a pena estudar mais.</p>
+      <form id="form-simulado" class="cartao">
+        <fieldset>
+          <legend>Disciplina</legend>
+          <div class="opcoes" id="disciplinas"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Quantidade de questões</legend>
+          <div class="opcoes">
+            <label><input type="radio" name="quantidade" value="5" checked> 5 questões</label>
+            <label><input type="radio" name="quantidade" value="10"> 10 questões</label>
+          </div>
+        </fieldset>
+        <button class="principal">Gerar simulado</button>
+      </form>
+      <div id="historico" hidden>
+        <h2>Seus últimos simulados</h2>
+        <ul></ul>
+      </div>
+    </section>
+
+    <section id="questao" hidden>
+      <p id="progresso-texto"></p>
+      <progress id="progresso" aria-labelledby="progresso-texto"></progress>
+      <form id="form-questao" class="cartao">
+        <fieldset>
+          <legend id="enunciado" tabindex="-1"></legend>
+          <div id="alternativas" class="alternativas"></div>
+        </fieldset>
+        <div id="correcao" role="status"></div>
+        <button class="principal" id="avancar">Responder</button>
+      </form>
+    </section>
+
+    <section id="resultado" hidden>
+      <h1 id="nota" tabindex="-1"></h1>
+      <div class="cartao">
+        <h2>Desempenho por disciplina</h2>
+        <ul id="por-disciplina"></ul>
+        <button type="button" class="principal" data-tela="inicio">Fazer outro simulado</button>
+      </div>
+      <form id="form-feedback" class="cartao">
+        <h2>O que você achou?</h2>
+        <label>Você é <select name="perfil"><option>Estudante</option><option>Professor(a)</option><option>Outro</option></select></label>
+        <label>Foi fácil de usar? <select name="facilidade"><option>5 - Muito fácil</option><option>4</option><option>3</option><option>2</option><option>1 - Muito difícil</option></select></label>
+        <label>Ajudou nos estudos? <select name="utilidade"><option>5 - Ajudou muito</option><option>4</option><option>3</option><option>2</option><option>1 - Não ajudou</option></select></label>
+        <label>Comentário (opcional) <textarea name="comentario" rows="3" maxlength="500"></textarea></label>
+        <button class="secundario">Compartilhar avaliação</button>
+        <p role="status" id="aviso-feedback"></p>
+      </form>
+    </section>
+
+    <section id="professor" hidden>
+      <h1>Monte sua lista de questões</h1>
+      <p class="apoio">Crie questões e envie o link para a turma. A lista fica salva neste navegador e vai dentro do próprio link.</p>
+      <form id="form-professor" class="cartao" novalidate>
+        <label>Disciplina <select name="disciplina" id="disciplina-professor"></select></label>
+        <label>Enunciado <textarea name="enunciado" rows="3" maxlength="1000"></textarea></label>
+        <fieldset>
+          <legend>Alternativas (marque a correta)</legend>
+          <div id="novas-alternativas"></div>
+        </fieldset>
+        <label>Explicação da resposta <textarea name="explicacao" rows="2" maxlength="1000"></textarea></label>
+        <div role="alert" id="erros"></div>
+        <button class="principal">Adicionar à lista</button>
+      </form>
+      <div class="cartao">
+        <h2>Sua lista</h2>
+        <ol id="lista"></ol>
+        <button type="button" class="secundario" id="copiar-link">Copiar link para a turma</button>
+        <p role="status" id="aviso-lista"></p>
+      </div>
+    </section>
+  </main>
+  <footer>Projeto de extensão universitária, gratuito e de código aberto. Nenhum dado pessoal é coletado.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
